@@ -364,3 +364,7 @@ If you use this computational platform, datasets, or algorithms, please cite:
 ## 📜 License
 
 This project is licensed under the [MIT License](LICENSE).
+
+<p align="center">
+  <sub>Design by <strong>Arat Dynamics</strong></sub>
+</p>
